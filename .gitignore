@@ -1,0 +1,30 @@
+# ---- Python backend ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- Runtime data (don't commit live attendance data) ----
+backend/attendance_log.csv
+backend/users.csv
+
+# ---- Arduino / build artifacts ----
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Local secrets override (optional) ----
+# If you keep a private copy of Config.h with real credentials, name it
+# Config.local.h and it will be ignored:
+src/Config/Config.local.h
